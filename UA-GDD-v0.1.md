@@ -10,8 +10,8 @@
 ***
 
 ## Indice (TODO)
-1 - [Introduccion]  
-1.1
+1 - [Introducción]  
+1.1 - [Concepto del juego]
 
 ***
 
@@ -74,12 +74,11 @@ Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que 
 [Humanos]: neophalem
 [Nemidor]: nemidor
 
-
 [Unumpentio]: Unumpentio
 
 [desarrolladores]: credits
 
-
-[Introduccion]: #1-introducci%C3%B3n 
+[Introducción]: #1-introducci%C3%B3n
+[Concepto del juego]: #11-concepto-del-juego
 
 [Unity3D]: http://unity3d.com/es/
