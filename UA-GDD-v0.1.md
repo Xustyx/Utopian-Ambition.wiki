@@ -11,7 +11,13 @@
 
 ## Indice (TODO)
 1 - [Introducción]  
-1.1 - [Concepto del juego]
+1.1 - [Concepto del juego]  
+1.2 - [Características principales]  
+1.3 - [Género]  
+1.4 - [Propósito y público objetivo]  
+1.5 - [Jugabilidad]  
+1.6 - [Estilo visual]  
+1.7 - [Alcance]  
 
 ***
 
@@ -23,7 +29,7 @@ Este es el documento de diseño que pertenece a **[Utopian Ambition]**.
 
 La principal función de este documento es detallar todos los elementos que pertenecerán y serán utilizados en las diferentes escenas del juego así poder facilitar en la mayor medida a los **[desarrolladores]** y dar una visión general del concepto.
 
-## 1.1 Concepto del juego
+### 1.1. Concepto del juego
 **[Utopian Ambition]** es un videojuego basada en una guerra futurista inconcluyente entre tres razas donde cada una lucha por sus intereses inalcanzables.  Entre estas tres razas nos encontramos con **[Grozuluk]**, los **[Xirturian]** y los **[Neophalem]**.
 
 Los **[Grozuluk]** son la raza mala de la ostia y más aun después de que su líder **Truñok** muriera por culpa indirecta de otra raza. No son muy listos pero lo suficiente como para dar por culo.
@@ -64,6 +70,18 @@ Los **[Humanos]**, cabreados de la ostia y concientes de haber vivido durante mi
 
 Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que bando estas.
 
+### 1.2. Características principales
+
+### 1.3. Género
+
+### 1.4. Propósito y público objetivo
+
+### 1.5. Jugabilidad
+
+### 1.6. Estilo visual
+
+### 1.7. Alcance
+
 
 [Utopian Ambition]: utopian-ambition
 
@@ -80,5 +98,11 @@ Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que 
 
 [Introducción]: #1-introducci%C3%B3n
 [Concepto del juego]: #11-concepto-del-juego
+[Características principales]: #12-caracter%C3%ADsticas-principales
+[Género]: #13-g%C3%A9nero
+[Propósito y público objetivo]: #14-prop%C3%B3sito-y-p%C3%BAblico-objetivo
+[Jugabilidad]: #15-jugabilidad
+[Estilo visual]: #16-estilo-visual
+[Alcance]: #17-alcance
 
 [Unity3D]: http://unity3d.com/es/
