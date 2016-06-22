@@ -34,8 +34,8 @@ descripción|
 A continuacion se describen cada atributo:
 - **nombre:** nombre de la carta.
 - **raza:** raza que puede utilitzar esta carta, valores possibles: [Neophalem], [Xirturian], [Grozuluk] y Neutral(todas pueden utilizarla).
-- **coste recurso primario:** cantidad de recurso primario que se necessita para jugar la carta.
-- **coste recurso secundario:** cantidad de recurso secundario que se necessita para jugar la carta.
+- **coste recurso primario*:** cantidad de recurso primario que se necessita para jugar la carta.
+- **coste recurso secundario*:** cantidad de recurso secundario que se necessita para jugar la carta.
 - **tipo:** define si la carta es [Unidad], [Edificio] o [Hechizo].
 - **rareza:** rareza de la carta. Quanto mayor sea, menor cantidad de esta carta se podrá poner en el mazo.
 - **habilidades*:** se listan las habilidades pasivas o activas que puede tener esta carta, sin contar modificaciones o mejoras dadas por otras cartas de hechizo.
