@@ -8,6 +8,7 @@ coste recurso primario|
 coste recurso secundario|
 tipo|
 rareza|
+velocidad|
 habilidades|
 cartas relacionadas|
 cartas que contrarrestan|
@@ -25,6 +26,7 @@ coste recurso primario|
 coste recurso secundario|
 tipo|
 rareza|
+velocidad|
 habilidades|
 cartas relacionadas|
 cartas que contrarrestan|
@@ -38,6 +40,7 @@ A continuacion se describen cada atributo:
 - **coste recurso secundario*:** cantidad de recurso secundario que se necessita para jugar la carta.
 - **tipo:** define si la carta es [Unidad], [Edificio] o [Hechizo].
 - **rareza:** rareza de la carta. Quanto mayor sea, menor cantidad de esta carta se podrá poner en el mazo.
+- **velocidad:** numero de casillas que puede moverde por _accion de movimiento_
 - **habilidades*:** se listan las habilidades pasivas o activas que puede tener esta carta, sin contar modificaciones o mejoras dadas por otras cartas de hechizo.
 - **cartas relacionadas*:** lista de las cartas relacionadas con esta, como por ejemplo hechizos relacionados con criaturas.
 - **cartas que contrarrestan*:** cartas que pueden llegar a contrarrestar esta
