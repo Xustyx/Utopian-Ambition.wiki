@@ -11,14 +11,14 @@
 
 ## Indice (TODO)
 1 - [Introducción]  
-1.1 - [Concepto del juego]  
-1.2 - [Características principales]  
-1.3 - [Género]  
-1.4 - [Propósito y público objetivo]  
-1.5 - [Jugabilidad]  
-1.6 - [Estilo visual]  
-1.7 - [Alcance]  
-
+  1.1 - [Concepto del juego]  
+  1.2 - [Características principales]  
+  1.3 - [Género]  
+  1.4 - [Propósito y público objetivo]  
+  1.5 - [Jugabilidad]  
+  1.6 - [Estilo visual]  
+  1.7 - [Alcance]  
+2 - [Referentes]  
 ***
 
 ## 1. Introducción
@@ -82,7 +82,12 @@ Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que 
 
 ### 1.7. Alcance
 
+### 2. Referentes
 
+- [Ironclad Tactics](https://youtu.be/eNXUVUCgLuk)
+- [Card Hunter](https://youtu.be/Sa7S5EDlY9s)
+- Advance Wars Saga: [Advance Wars 2](https://youtu.be/T5vBW2L7ywY)
+- Might and Magic Heroes Saga: [Might and Magic Heroes VII](https://youtu.be/Fh0fIsbEg3A)
 [Utopian Ambition]: utopian-ambition
 
 [Grozuluk]: grozuluk
@@ -104,5 +109,6 @@ Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que 
 [Jugabilidad]: #15-jugabilidad
 [Estilo visual]: #16-estilo-visual
 [Alcance]: #17-alcance
+[Referentes]: #2-referentes
 
 [Unity3D]: http://unity3d.com/es/
