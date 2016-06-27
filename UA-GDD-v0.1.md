@@ -89,13 +89,27 @@ Las principales características de **[Utopian Ambition]** son:
 
 ### 1.4. Propósito y público objetivo
 
+El propósito principal de **[Utopian Ambition]** es el de crear un juego *indie* y aprender del resultado para futuros juegos.
 
+El juego va dirigido a todo tipo de jugadores centrándose especialmente como juego casual para jugadores competitivos que van desde los **MOBA**, pasando por los **TCG** y acabando en los **RTS**.
 
 ### 1.5. Jugabilidad
 
+Las partidas de **[Utopian Ambition]** empiezan en un mapa *(Tablero hexagonal)* donde de buenas a primeras tenemos una base principal colocada con un par de recolectores y una mano de cartas de nuestro mazo previamente configurado.
+
+Básicamente podemos reducir la *jugabilidad* en los tres tipos de carta que existen:
+
+- **Unidades**: Para invocar las unidades se requiere previamente unos requisitos, principalmente, construcciones. Una vez se cumplen los requisitos podemos utilizarlas y estas aparecerán en el tablero un turno después de ser utilizadas. Las unidades pueden desplazarse por el mapa, atacar enemigos y ser destruidas.
+- **Construcciones**: Las construcciones nos permiten crear y utilizar los otros dos tipos de cartas. Al invocar este tipo escogeremos un punto permitido del tablero donde colocaremos la construcción y permanecerá hasta finalizar la partida o ser destruido.
+- **Hechizos**: Esta tipo de carta nos permite realizar diferentes tipos de acciones con las unidades y construcciones existentes, ya sea desde mediante bufos, habilidades adquiridas o instantáneas y diferentes tipos de juegos con las cartas.
+
 ### 1.6. Estilo visual
 
+Visualmente el juego tiene que ser limpio y ordenado, sin cargar mucho el tablero para que el jugador pueda comprender rápidamente su estado. Principalmente como prototipo utilizaremos *low-poly* y más adelante entraremos en detalles sobre la *UI / CARTAS* y mapa pero podríamos aumentar un poco los polígonos y aplicar *cel shading* sin pasarnos.
+
 ### 1.7. Alcance
+
+En la primera versión el objetivo principal es obtener un juego modular, simple, fácilmente ampliable y perfectamente jugable sin muchos bugs.
 
 ### 2. Referentes
 
