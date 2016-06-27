@@ -72,9 +72,24 @@ Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que 
 
 ### 1.2. Características principales
 
+Las principales características de **[Utopian Ambition]** son:
+
+- **Competitivo**:  El juego debe de ser competitivo, con un sistema de **ELO** justo, en el que una derrota no suponga una gran perdida de puntos pero tampoco se tome a la ligera.
+- **Activo**: Aunque el juego no sea un **RTS** puro, se debe de primar la acción y la sensación de tensión durante la partida permitiendo realizar muchas acciones durante el turno del jugador.
+- **Versátil**: La raza escogida no debe de limitar el estilo de juego del jugador, es decir, cada raza tiene que tener las suficientes cartas para poder combinarlas y adaptarlas al estilo deseado.
+- **Ampliable**: El juego debe poder ampliarse con diferentes mapas, modos de juego, cartas y razas.
+- **Progresivo**: El jugador debe de conseguir puntos para desbloquear cartas. Desbloquear todas las cartas de una raza no debería ser algo muy costoso en términos de tiempo.
+
 ### 1.3. Género
 
+**[Utopian Ambition]** pretende ser un juego estilo **Tactics** con una mezcla de **RTS** y **TCG**.
+- **TCG**: Cada raza tiene sus cartas que se van adquiriendo al jugar con estas. También existen cartas genéricas que todas las razas comparten.
+- **RTS**: El jugador gestiona las construcciones y unidades mediante las cartas y estas son utilizadas como si de un **RTS** se tratara.
+- **Tactics**: Al mezclar el **TCG** y el **RTS** mediante un tablero hexagonal el juego adquiere un punto mas de estrategia convirtiéndolo en un derivado de **Tactics**.
+
 ### 1.4. Propósito y público objetivo
+
+
 
 ### 1.5. Jugabilidad
 
