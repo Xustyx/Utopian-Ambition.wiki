@@ -12,12 +12,13 @@
 ## Indice (TODO)
 1 - [Introducción]  
   1.1 - [Concepto del juego]  
-  1.2 - [Características principales]  
-  1.3 - [Género]  
-  1.4 - [Propósito y público objetivo]  
-  1.5 - [Jugabilidad]  
-  1.6 - [Estilo visual]  
-  1.7 - [Alcance]  
+  1.2 - [Historia]
+  1.3 - [Características principales]  
+  1.4 - [Género]  
+  1.5 - [Propósito y público objetivo]  
+  1.6 - [Jugabilidad]  
+  1.7 - [Estilo visual]  
+  1.8 - [Alcance]  
 2 - [Referentes]  
 ***
 
@@ -37,6 +38,8 @@ Los **[Grozuluk]** son la raza mala de la ostia y más aun después de que su l�
 Los **[Xirturian]**, también conocidos como los **guardianes**, se encargan de mantener a raya a los **[Grozuluk]** y otras razas para que no vayan del palo por el universo, aun así, ya están un poco hasta los huevos de salvar el culo a todo dios. Son una raza exageradamente inteligente, sin malicia, que intentan mantener el orden y la justicia universal.
 
 Los **[Neophalem]**, basicamente los humanos de toda la vida. Después de petarse entre ellos, los pocos que quedaron se bautizaron con ese nombre en referencia a los [Nefilim] *(Ángeles caídos)* o **[Xirturian]**.
+
+### 1.2. Historia
 
 Todo empezó hace dos mil millones de años, cuando una raza parecida a los **[Neophalem]** llamada **[Nemidor]**, condenada a su propia extinción, pretendió destruir todo el universo.
 
@@ -70,7 +73,7 @@ Los **[Humanos]**, cabreados de la ostia y concientes de haber vivido durante mi
 
 Y aquí estamos, en una guerra a tres bandas donde tú tienes que elegir de que bando estas.
 
-### 1.2. Características principales
+### 1.3. Características principales
 
 Las principales características de **[Utopian Ambition]** son:
 
@@ -80,20 +83,20 @@ Las principales características de **[Utopian Ambition]** son:
 - **Ampliable**: El juego debe poder ampliarse con diferentes mapas, modos de juego, cartas y razas.
 - **Progresivo**: El jugador debe de conseguir puntos para desbloquear cartas. Desbloquear todas las cartas de una raza no debería ser algo muy costoso en términos de tiempo.
 
-### 1.3. Género
+### 1.4. Género
 
 **[Utopian Ambition]** pretende ser un juego estilo **Tactics** con una mezcla de **RTS** y **TCG**.
 - **TCG**: Cada raza tiene sus cartas que se van adquiriendo al jugar con estas. También existen cartas genéricas que todas las razas comparten.
 - **RTS**: El jugador gestiona las construcciones y unidades mediante las cartas y estas son utilizadas como si de un **RTS** se tratara.
 - **Tactics**: Al mezclar el **TCG** y el **RTS** mediante un tablero hexagonal el juego adquiere un punto mas de estrategia convirtiéndolo en un derivado de **Tactics**.
 
-### 1.4. Propósito y público objetivo
+### 1.5. Propósito y público objetivo
 
 El propósito principal de **[Utopian Ambition]** es el de crear un juego *indie* y aprender del resultado para futuros juegos.
 
 El juego va dirigido a todo tipo de jugadores centrándose especialmente como juego casual para jugadores competitivos que van desde los **MOBA**, pasando por los **TCG** y acabando en los **RTS**.
 
-### 1.5. Jugabilidad
+### 1.6. Jugabilidad
 
 Las partidas de **[Utopian Ambition]** empiezan en un mapa *(Tablero hexagonal)* donde de buenas a primeras tenemos una base principal colocada con un par de recolectores y una mano de cartas de nuestro mazo previamente configurado.
 
@@ -103,11 +106,11 @@ Básicamente podemos reducir la *jugabilidad* en los tres tipos de carta que exi
 - **Construcciones**: Las construcciones nos permiten crear y utilizar los otros dos tipos de cartas. Al invocar este tipo escogeremos un punto permitido del tablero donde colocaremos la construcción y permanecerá hasta finalizar la partida o ser destruido.
 - **Hechizos**: Esta tipo de carta nos permite realizar diferentes tipos de acciones con las unidades y construcciones existentes, ya sea desde mediante bufos, habilidades adquiridas o instantáneas y diferentes tipos de juegos con las cartas.
 
-### 1.6. Estilo visual
+### 1.7. Estilo visual
 
 Visualmente el juego tiene que ser limpio y ordenado, sin cargar mucho el tablero para que el jugador pueda comprender rápidamente su estado. Principalmente como prototipo utilizaremos *low-poly* y más adelante entraremos en detalles sobre la *UI / CARTAS* y mapa pero podríamos aumentar un poco los polígonos y aplicar *cel shading* sin pasarnos.
 
-### 1.7. Alcance
+### 1.8. Alcance
 
 En la primera versión el objetivo principal es obtener un juego modular, simple, fácilmente ampliable y perfectamente jugable sin muchos bugs.
 
@@ -132,12 +135,13 @@ En la primera versión el objetivo principal es obtener un juego modular, simple
 
 [Introducción]: #1-introducci%C3%B3n
 [Concepto del juego]: #11-concepto-del-juego
-[Características principales]: #12-caracter%C3%ADsticas-principales
-[Género]: #13-g%C3%A9nero
-[Propósito y público objetivo]: #14-prop%C3%B3sito-y-p%C3%BAblico-objetivo
-[Jugabilidad]: #15-jugabilidad
-[Estilo visual]: #16-estilo-visual
-[Alcance]: #17-alcance
+[Historia]: #12-historia
+[Características principales]: #13-caracter%C3%ADsticas-principales
+[Género]: #14-g%C3%A9nero
+[Propósito y público objetivo]: #15-prop%C3%B3sito-y-p%C3%BAblico-objetivo
+[Jugabilidad]: #16-jugabilidad
+[Estilo visual]: #17-estilo-visual
+[Alcance]: #18-alcance
 [Referentes]: #2-referentes
 
 [Unity3D]: http://unity3d.com/es/
