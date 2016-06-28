@@ -12,7 +12,7 @@
 ## Indice (TODO)
 1 - [Introducción]  
   1.1 - [Concepto del juego]  
-  1.2 - [Historia]
+  1.2 - [Historia]  
   1.3 - [Características principales]  
   1.4 - [Género]  
   1.5 - [Propósito y público objetivo]  
