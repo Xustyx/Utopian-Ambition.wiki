@@ -120,6 +120,7 @@ En la primera versión el objetivo principal es obtener un juego modular, simple
 - [Card Hunter](https://youtu.be/Sa7S5EDlY9s)
 - Advance Wars Saga: [Advance Wars 2](https://youtu.be/T5vBW2L7ywY)
 - Might and Magic Heroes Saga: [Might and Magic Heroes VII](https://youtu.be/Fh0fIsbEg3A)
+- [Battle Worlds: Kronos](https://www.youtube.com/watch?v=wSRHGkdvOw0)
 [Utopian Ambition]: utopian-ambition
 
 [Grozuluk]: grozuluk
