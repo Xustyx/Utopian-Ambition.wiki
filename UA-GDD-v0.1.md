@@ -2,8 +2,7 @@
 ### Utopian ambition
 
 > 19/06/2016 (v0.1)  
-> David de la Rica Areizaga  
-> Guisela Aguirre Varela
+> David de la Rica Areizaga
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Utopian Ambition</span> por <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/Xustyx" property="cc:attributionName" rel="cc:attributionURL">https://github.com/Xustyx</a> se distribuye bajo una <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional</a>.
 
